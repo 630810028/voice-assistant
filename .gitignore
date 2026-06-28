@@ -1,0 +1,44 @@
+# === 绝对要忽略的密钥 ===
+.env
+*.env
+*.key
+*.pem
+secrets.json
+
+# === Python 缓存与虚拟环境 ===
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+ENV/
+
+# === 语音助手特有：音频和日志（可能包含隐私） ===
+logs/
+*.log
+temp_audio/
+recordings/
+*.wav
+*.mp3
+*.pkl
+
+# === 本地语音模型（大文件，不提交） ===
+vosk-model-*/
+*.mdl
+*.fst
+*.ie
+
+# === IDE 与系统 ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# === 调试文件 ===
+*.html
+
+# === 用户数据和日志（可能包含隐私） ===
+xiangxiang_*.log
+xiangxiang_*.jsonl
+xiangxiang_*.json
